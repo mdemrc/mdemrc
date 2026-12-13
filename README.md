@@ -96,7 +96,7 @@ Native Android work emphasises architecture that survives beyond a single screen
 
 | Project | Focus |
 |--------|--------|
-| [**ChatGBT-Desktop**](https://github.com/mdemrc/ChatGBT-Desktop) | WinForms ChatGPT-style desktop client |
+| [**ChatGPT-Desktop**](https://github.com/mdemrc/ChatGPT-Desktop) | WinForms ChatGPT-style desktop client |
 | [**Kolay_Ezber_V2**](https://github.com/mdemrc/Kolay_Ezber_V2) | Flashcard study app with spaced repetition style flows |
 | [**KolayEzber-Beta**](https://github.com/mdemrc/KolayEzber-Beta) | Earlier KolayEzber iteration and UI experiments |
 | [**Entitiy-Framework-Urun-Yonetim-Uygulamasi**](https://github.com/mdemrc/Entitiy-Framework-Urun-Yonetim-Uygulamasi) | Admin vs customer storefront modelling with Entity Framework |
